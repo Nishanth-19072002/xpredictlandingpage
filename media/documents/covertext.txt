@@ -1,0 +1,17 @@
+Dear Hiring Manager,
+
+I am writing to express my interest in the VLSI Engineer / Associate Engineer Fresher position at your organization. I am currently pursuing a Bachelor of Engineering in Electronics and Communication with a strong focus on VLSI design and digital systems.
+
+During my academic and internship experience, I have gained hands-on exposure to both digital and analog design concepts. I have worked on projects such as a 4-bit ALU design involving RTL development, synthesis using Cadence Genus, and analysis of timing, area, and power. Additionally, I designed a Multiply-Accumulate (MAC) unit at the schematic level using Cadence Virtuoso, where I performed transient simulations and analyzed delay characteristics.
+
+I have also completed an internship where I learned CMOS fundamentals, schematic design, basic layout concepts, and functional verification using simulation and waveform analysis. My technical skills include Verilog HDL, Cadence Virtuoso, Cadence Genus, and a strong understanding of VLSI design flow and RTL concepts.
+
+I am highly motivated to begin my career in VLSI design and eager to contribute to innovative semiconductor solutions while continuously learning and improving my skills.
+
+I would welcome the opportunity to discuss how my background and enthusiasm align with your team’s goals. Thank you for your time and consideration.
+
+Sincerely,
+Bhavitha N
+📧 [bhavithanarayanappa044@gmail.com]
+📱 +91 8951288646
+🔗 GitHub: github.com/Bhavi5017

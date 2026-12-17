@@ -1,0 +1,965 @@
+ {% extends "base.html" %}
+{% load static %}
+ {% block content %}   
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <h1 class="display-3 text-white animated slideInRight">About Us</h1>
+            <nav aria-label="breadcrumb">
+               <ol class="breadcrumb animated slideInRight mb-0">
+                    <li class="breadcrumb-item"><a href="/">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="contact">Contact</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+    <!-- About Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                   <!--  <div class="row gx-3 h-100">
+                        <div class="col-6 align-self-start wow fadeInUp" data-wow-delay="0.1s">
+                            <img class="img-fluid" src="{% static 'img/about-1.jpg' %}">
+                        </div>
+                        <div class="col-6 align-self-end wow fadeInDown" data-wow-delay="0.1s">
+                            <img class="img-fluid" src="{% static 'img/about-2.jpg' %}">
+                        </div>
+                    </div> -->
+                </div>
+               <!--  <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s"> -->
+               
+                   
+					<div class="d-flex">
+                                
+                                <div>
+                                    <h3 class="display-5">Our Vision</h3>
+                                    <span>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Innovation driven by commercializeable social and business needs</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Indigenization of engineering products backed by strong research</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Improving environmental and social standards via sustainable business</p>
+                           
+                                    </span>
+                                </div>
+                            </div>
+
+						<!--   <h1 class="display-5">Tough Times Never Last, But Tough Peaple Do</h1>	
+					<p class="fw-medium text-uppercase text-primary mb-2">About Entrepreneurship </p>
+					<p class="fw-medium text-uppercase text-primary mb-2" align="justify">It all started when these two young brains came back to India after completing their masters in waste water management and
+						thermodynamics from the prestigious Cranfield University, UK. An exclusive 5 years+ research done by these young entrepreneurs
+						lead to the manufacture of the first prototype in the year 2018 in a small lab set up.
+					</p> -->
+			<h1 class="display-5">Our Founders</h1>
+                    <div class="row g-4">
+                <div class="col-lg-3 col-md-3 wow ">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/kirthi1.jpeg' %}"  style="max-width:80%" alt="">
+                                <h5>Mrs. Kirti Bahadur Bardiya</h5>
+                                <span class="text-primary">Founder and Managing Director</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                    	<div class="team-item">
+                    	<p align="justify">
+                    	Mrs. Kirti Bardiya received her B.E in environmental engineering from KIT Kolhapur (2009). She received fully funded commonwealth scholarship from Cranfield University, UK for M.Sc water and wastewater engineering (2011). At Cranfield, she was
+						mentored by Dr. Simon Judd one of the top five international authors in water and wastewater treatment technology. Subsequently, she worked at MWH, Mumbai, shah technical consultancy, Pune as an environmental design engineer etc. She also worked as wastewater
+						consultant for few companies for more than a decade.
+                    	
+                    	</p>
+                    	</div>
+                    	</div>
+                    </div>
+                     <div class="row g-4">
+                
+                    <div class="col-lg-8">
+                    	<div class="team-item">
+                    	<p align="justify">
+                    	Mr. Gajanana hegde holds masters in thermal power engineering from Cranfield University, UK (2011).His expertise lies in Gas Turbine with hands on industry experience in engine performance
+						simulation, CFD on engine components and software tool development for fault/degradation diagnostics and prognostics and data
+						analytics of gas turbines. He worked at national aerospace laboratory, Bangalore, Quest Global Pvt. Ltd as an Engineer (Fluids) for
+						Rolls Royce, UK before founding Xpredict automation solutions in 2016.He holds three international patents in the field of gas turbine
+						and combustion
+                    	</p>
+                    	</div>
+                    	</div>
+                    	<div class="col-lg-3 col-md-3 wow ">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/gajju.jpeg' %}" style="width: 200px; height: 200px; object-fit: cover;">
+                                <h5>Mr. Gajanana B Hegde</h5>
+                                <span class="text-primary"> Founder and CEO</span>
+                        </div>
+                    </div>
+                    </div>
+                    
+                </div>
+                
+                   <!--  <div class="d-flex align-items-center mb-4">
+                        <div class="flex-shrink-0 bg-primary p-4">
+                            <h1 class="display-2">25</h1>
+                            <h5 class="text-white">Years of</h5>
+                            <h5 class="text-white">Experience</h5>
+                        </div>
+                        <div class="ms-4">
+                            <p><i class="fa fa-check text-primary me-2"></i>Power & Energy</p>
+                            <p><i class="fa fa-check text-primary me-2"></i>Civil Engineering</p>
+                            <p><i class="fa fa-check text-primary me-2"></i>Chemical Engineering</p>
+                            <p><i class="fa fa-check text-primary me-2"></i>Mechanical Engineering</p>
+                            <p class="mb-0"><i class="fa fa-check text-primary me-2"></i>Oil & Gas Engineering</p>
+                        </div>
+                    </div>
+                    <div class="row pt-2">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="flex-shrink-0 btn-lg-square rounded-circle bg-primary">
+                                    <i class="fa fa-envelope-open text-white"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <p class="mb-2">Email us</p>
+                                    <h5 class="mb-0">info@example.com</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="flex-shrink-0 btn-lg-square rounded-circle bg-primary">
+                                    <i class="fa fa-phone-alt text-white"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <p class="mb-2">Call us</p>
+                                    <h5 class="mb-0">+012 345 6789</h5>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+    <!-- About End -->
+
+
+
+     <!-- Team Start -->
+	<!-- <div class="container-xxl py-5">-->
+        <div class="container">
+            <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <!-- <p class="fw-medium text-uppercase text-primary mb-2">Our Team</p>-->
+                <h1 class="display-5 mb-5">Our Core Team</h1>
+            </div>
+            <div class="row g-4">
+						        <div class="row">
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-3">
+                <div class="image-flip" >
+                    <div class="mainflip flip-0">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="{% static 'img/bkhegde.jpeg' %}" alt="card image"></p>
+                                    <h4 class="card-title">B K Hegde</h4>
+                                    <p class="card-text">Business Advisor</p>
+                                  
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h4 class="card-title">B K Hegde</h4>
+                                    <p class="card-text">Our Financial, Business and Insurance advisor. He has 40+ years of experience in the field of insurance and business management. His charismatic personality is the driving force of our company. It won't be an exaggeration to say that his experience and inputs  and contributions are the backbone of Xpredict.</p>
+                                    <ul class="list-inline">
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-skype"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-google"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+			<div class="col-xs-12 col-sm-6 col-md-3">
+                <div class="image-flip" >
+                    <div class="mainflip flip-0">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="{% static 'img/arun.jpg' %}" alt="card image"></p>
+                                    <h4 class="card-title">Arun Kumar</h4>
+                                    <p class="card-text">Marketing Advisor</p>
+                                  
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h4 class="card-title">Arun Kumar</h4>
+                                    <p class="card-text">Our marketing advisor with vast experience in the marketing field. His contribution has made our company step ahead and reach greater heights in a short span of time</p>
+                                     <ul class="list-inline">
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-skype"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-google"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-3">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="{% static 'img/dr_vibha.jpg' %}" alt="card image"></p>
+                                    <h4 class="card-title">Dr Vibha</h4>
+                                    <p class="card-text">Medical Officer</p>
+                                   
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h4 class="card-title">Dr Vibha</h4>
+                                    <p class="card-text">Our Registered medical officer, who has 14+ years of experience in the medical field. A consultant physician and medical advisor at our production unit</p>
+                                    <ul class="list-inline">
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-skype"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-google"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-3">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="{% static 'img/siva.jpeg' %}" alt="card image"></p>
+                                    <h4 class="card-title">Sivanandam N</h4>
+                                    <p class="card-text">Product Manager</p>
+                                  
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h4 class="card-title">Sivanandam N</h4>
+                                    <p class="card-text">
+									One of the key persons of our team, who handles the technological aspects. A versatile and inquisitive personality whose confident approach has contributed in achieving successful implementation of IoT Models and solved many of the unpredicted glitches encountered during the development of our software and apps.
+									</p>
+                                     <ul class="list-inline">
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-skype"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-google"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-3">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="{% static 'img/pavee1.jpg' %}" alt="card image"></p>
+                                    <h4 class="card-title">Paveena A C</h4>
+                                    <p class="card-text">Software Engineer</p>
+                                   
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h4 class="card-title">Paveena A C</h4>
+                                    <p class="card-text">
+									Our software engineer who has experience in both mechanical manufacturing processes as well as the software division has been a very useful hand in improvisation and installation of our products.
+									</p>
+                                    <ul class="list-inline">
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-skype"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-google"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-3">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="{% static 'img/madu.jpeg' %}" alt="card image"></p>
+                                    <h4 class="card-title">Madhu S Gowda</h4>
+                                    <p class="card-text">Product Engineer</p>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h4 class="card-title">Madhu S Gowda</h4>
+                                    <p class="card-text">Our product Engineer who solely holds the responsibility of bringing the mechanical part of the product from scratch to shelf. He has been consistently leading the manufacturing division and successfully downloaded every sketch of machine into reality.</p>
+                                    <ul class="list-inline">
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-skype"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-google"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-3">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="{% static 'img/geetha.jpeg' %}" alt="card image"></p>
+                                    <h4 class="card-title">Geethashree</h4>
+                                    <p class="card-text">Office Admin</p>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h4 class="card-title">Geethashree</h4>
+                                    <p class="card-text">Our admin officer is a true symbol of women empowerment, who takes care of all the inward and outward movements of raw materials to final dispatch, taking care of the documentation part and over all office administration.</p>
+                                     <ul class="list-inline">
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-skype"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-google"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+			            <div class="col-xs-12 col-sm-6 col-md-3">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="{% static 'img/shashank1.jpg' %}" alt="card image"></p>
+                                    <h4 class="card-title">Shashank</h4>
+                                    <p class="card-text">System Engineer</p>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h4 class="card-title">Shashank</h4>
+                                    <p class="card-text">Our Site supervisor, a very sharp and precise thinker, who has immensely contributed in electrical circuit planning, connections and solved many of the unexpected and accidental apprehensions. He is successfully handling one of the branch offices located away from the mother unit.</p>
+                                    <ul class="list-inline">
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-skype"></i>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item">
+                                            <a class="social-icon text-xs-center" target="_blank" href="#">
+                                                <i class="fab fa-google"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+
+        </div>
+					  
+			<!--		  <div class="col-lg-3 col-md-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/bkhegde.jpeg' %}" alt=""  style="width: 300px; height: 337px; object-fit: cover;">
+                        <div class="d-flex">
+                            <div class="flex-shrink-0 btn-square bg-primary" style="width: 90px; height: 90px;">
+                                <i class="fa fa-2x fa-share text-white"></i>
+                            </div>
+                            <div class="position-relative overflow-hidden bg-light d-flex flex-column justify-content-center w-100 ps-4"
+                                style="height: 90px;">
+                                <h6>B K Hegde</h6>
+                                <span class="text-primary">ADVISOR</span>
+                                <div class="team-social">
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+                <div class="col-lg-3 col-md-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/dr_vibha.jpg' %}" alt=""  style="width: 300px; height: 337px; object-fit: cover;">
+                        <div class="d-flex">
+                            <div class="flex-shrink-0 btn-square bg-primary" style="width: 90px; height: 90px;">
+                                <i class="fa fa-2x fa-share text-white"></i>
+                            </div>
+                            <div class="position-relative overflow-hidden bg-light d-flex flex-column justify-content-center w-100 ps-4"
+                                style="height: 90px;">
+                                <h6>Dr.Vibha Hegde</h6>
+                                <span class="text-primary">MEDICAL OFFICER</span>
+                                <div class="team-social">
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+				 <div class="col-lg-3 col-md-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/siva.jpeg' %}" alt=""  style="width: 300px; height: 337px; object-fit: cover;" >
+                        <div class="d-flex">
+                            <div class="flex-shrink-0 btn-square bg-primary" style="width: 90px; height: 90px;">
+                                <i class="fa fa-2x fa-share text-white"></i>
+                            </div>
+                            <div class="position-relative overflow-hidden bg-light d-flex flex-column justify-content-center w-100 ps-4"
+                                style="height: 90px;">
+                                <h6>Sivanandam N</h6>
+                                <span class="text-primary">PRODUCT MANAGER</span>
+                                <div class="team-social">
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/pavee.jpg' %}" alt=""  style="width: 300px; height: 337px; object-fit: cover;">
+                        <div class="d-flex">
+                            <div class="flex-shrink-0 btn-square bg-primary" style="width: 90px; height: 90px;">
+                                <i class="fa fa-2x fa-share text-white"></i>
+                            </div>
+                            <div class="position-relative overflow-hidden bg-light d-flex flex-column justify-content-center w-100 ps-4"
+                                style="height: 90px;">
+                                <h6>Paveen A C</h6>
+                                <span class="text-primary">SOFTWARE ENGINEER</span>
+                                <div class="team-social">
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               </div>
+                 <br>
+                <br>
+               
+                <div class="row g-4">
+                <div class="col-lg-3 col-md-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/madu.jpeg' %}" alt=""  style="width: 300px; height: 337px; object-fit: cover;">
+                        <div class="d-flex">
+                            <div class="flex-shrink-0 btn-square bg-primary" style="width: 90px; height: 90px;">
+                                <i class="fa fa-2x fa-share text-white"></i>
+                            </div>
+                            <div class="position-relative overflow-hidden bg-light d-flex flex-column justify-content-center w-100 ps-4"
+                                style="height: 90px;">
+                                <h6>Madhu S Gowda</h6>
+                                <span class="text-primary">PRODUCT ENGINEER</span>
+                                <div class="team-social">
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/geetha.jpeg' %}"  alt=""  style="width: 300px; height: 337px; object-fit: cover;">
+                        <div class="d-flex">
+                            <div class="flex-shrink-0 btn-square bg-primary" style="width: 90px; height: 90px;">
+                                <i class="fa fa-2x fa-share text-white"></i>
+                            </div>
+                            <div class="position-relative overflow-hidden bg-light d-flex flex-column justify-content-center w-100 ps-4"
+                                style="height: 90px;">
+                                <h6>Geethashree</h6>
+                                <span class="text-primary">ADMIN OFFICER</span>
+                                <div class="team-social">
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-3 wow fadeInUp" data-wow-delay="0.5s"style="align:center;">
+                    <div class="team-item">
+                        <img class="img-fluid" src="{% static 'img/shashank.jpeg' %}" alt=""  style="width: 300px; height: 337px; object-fit: cover;">
+                        <div class="d-flex">
+                            <div class="flex-shrink-0 btn-square bg-primary" style="width: 90px; height: 90px;">
+                                <i class="fa fa-2x fa-share text-white"></i>
+                            </div>
+                            <div class="position-relative overflow-hidden bg-light d-flex flex-column justify-content-center w-100 ps-4"
+                                style="height: 90px;">
+                                <h6>Shashank</h6>
+                                <span class="text-primary">SYSTEM ENGINEER</span>
+                                <div class="team-social">
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-dark rounded-circle mx-1" href=""><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>-->
+                </div>
+            </div>
+        </div>
+    <!-- Team End -->
+
+	     <!-- Team Start -->
+	 <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <!--  <p class="fw-medium text-uppercase text-primary mb-2">Our Milestones</p>-->
+                <h1 class="display-5 mb-5">Our Milestones</h1>
+            </div>
+			
+			<div class="container">
+          
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="main-timeline7">
+                        <div class="timeline">
+                            <div class="timeline-icon"><i class="fa fa-bicycle"></i></div>
+                            <span class="year">2018</span>
+                            <div class="timeline-content">
+                                <h5 class="title">Establishment</h5>
+                                <p class="description">
+                                   Strong Research emphasis for indigenization and development of technology products in the field of Water, Water treatment, Machines and Equipment, IoT and product automation sectors
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-icon"><i class="fa fa-car"></i></div>
+                            <span class="year">2019</span>
+                            <div class="timeline-content">
+                                <h5 class="title">First prototype of HidRec</h5>
+                                <p class="description">
+                                   First Proof-of-concept model. It was designed to test, early in the design process, the fundamental technologies upon which the product is based.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-icon"><i class="fa fa-bus"></i></div>
+                            <span class="year">2019</span>
+                            <div class="timeline-content">
+                                <h5 class="title">First prototype of controllers and allied sub-systems</h5>
+                                <p class="description">
+                                    Pilot Controller with 54 digital input/output pins, 16 analog inputs, 4 UARTs was built with sub-systems.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-icon"><i class="fa fa-plane"></i></div>
+                            <span class="year">2021</span>
+                            <div class="timeline-content">
+                                <h5 class="title">India’s first low cost high through put peristaltic pumps and dosing systems</h5>
+                                <p class="description">
+                                    Make in India, low cost positive displacement pump was manufactured.
+                                </p>
+                            </div>
+                        </div>
+						<div class="timeline">
+                            <div class="timeline-icon"><i class="fa fa-fighter-jet"></i></div>
+                            <span class="year">2022</span>
+                            <div class="timeline-content">
+                                <h5 class="title">Standardisation, manufacturing plant set-up and start of commercial installation of HidRec</h5>
+                                <p class="description">
+                                    New Manufacturing Plant was Setup with Commercial Products Installation.
+                                </p>
+                            </div>
+                        </div>
+						<div class="timeline">
+                            <div class="timeline-icon"><i class="fa fa-rocket"></i></div>
+                            <span class="year">2023</span>
+                            <div class="timeline-content">
+                                <h5 class="title">A full-fledged IoT enabled Water Reclaimer with Drsti Software</h5>
+                                <p class="description">
+                                    Real-time Monitoring of waste water treatment plant
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+			 </div>
+            </div>
+        </div>
+	
+
+
+    <!-- Features Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="position-relative me-lg-4">
+                        <img class="img-fluid w-100" src="{% static 'img/team.jpg' %}" alt="">
+                <!--         <span
+                            class="position-absolute top-50 start-100 translate-middle bg-white rounded-circle d-none d-lg-block"
+                            style="width: 120px; height: 120px;"></span> -->
+                     <!--    <button type="button" class="btn-play" data-bs-toggle="modal"
+                            data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-bs-target="#videoModal">
+                            <span></span>
+                        </button> -->
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                
+                    <h1 class="display-5 mb-4">OUR IMPACT</h1>
+                    <!-- <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et
+                        eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet
+                    </p> -->
+                    <div class="row gy-4">
+                        <!--< div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0 btn-lg-square rounded-circle bg-primary">
+                                    <i class="fa fa-check text-white"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <h4>Sustainability of Business</h4>
+                                    <span><li>With Hidrec, any standard industry setup can reclaim upto 80% of their basic operational necessity which is water back to primary purpose</li>
+									<li>Hidrec is completely modular/portable, and occupies only 25sqft. This reduces operational and setup costs, increases business continuity.</li></span>                                
+                                </div>
+                            </div>
+                        </div> -->
+						<div class="col-12">
+                            <div class="d-flex">
+                                
+                                <div class="">
+                                    <h3>Economic</h3>
+                                    <span>
+										<p align="justify"><i class="fa fa-check text-primary me-2"></i>Sustainable and Environmentally Friendly</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Any standard industry setup can reclaim up to 80% of their basic operational necessity which is water back to Primary purpose</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Modular/portable and occupies only 25sqft</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Reduced operational and setup costs, increased business continuity</p>
+                                    	
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex">
+                                
+                                <div class="">
+                                    <h3>Environmental</h3>
+                                    <span>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Conservation of natural resource: HidRec helps conserve</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Land: HidRec has a through-put of 781 Liters per square foot per day. That is around 20 times the comparable market value</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Water: Reclaims 85% of effluent water and  isinfects it for use of primary purpose</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Energy: Consumes only 0.05 Watts per liter of water treated</p>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex">
+                               
+                                <div class="">
+                                    <h3>Social</h3>
+                                    <span>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>Availability of natural resource</p>
+                                    	<p align="justify"><i class="fa fa-check text-primary me-2"></i>HidRec reclaims water at nearly 2 paise per liter. </p>
+                                    	<p align=""><i class="fa fa-check text-primary me-2"></i>This not just reduces costs of supply water but also increases availability of fresh water for other social consumption.</p 
+                                    	<p align=""><i class="fa fa-check text-primary me-2"></i>With addition of simple TDS removal systems, output water of HidRec is fit for human consumption.
+                                    	</p>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features End -->
+
+<!--<div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="fw-medium text-uppercase text-primary mb-2">Where Do We Stand</p>
+                <h4>Committed to International Climate change Goal</h4> 
+                </div><br>
+                 <div class="row g-4">
+                	
+                  
+                    <div class="col-lg-8 col-md-3 ">
+                    		<p align="justify">Water technology initiative (WTI), launched in august 2007, aims to strengthen the R&D capacity and capability to develop research-based solutions for existing and emerging water
+								challenges facing the country in the area of water quality, quantity and water reuse and recycling.The program promotes national and collaborative developmental research, builds the capacity of
+								research professionals and water managers, evolves methodology for the development of customized solutions suited to social context and develop synergies with line departments. The
+								scheme is also relevant to the national mission of “Swachh Bharat” and “Namami Gange”.</p>	
+								<p align="justify">Under “make in India” program, Swachh Bharat mission 2, Amrut 2.0,urban WASH challenge, toilet board coalition and many more committees and schemes are introduced to solve
+							the environmental issues. The mission seeks to promote Atama Nirbhay Bharat through encouraging startups and women entrepreneurs. Mission focuses on strengthening of urban local bodies and
+							water security of the cities. Major reforms includes lake rejuvenation, rainwater harvesting, decentralization of cetps,40% industrial water demand through recycled wastewater, improving land
+							use efficiency for agricultural purposes.</p>   
+                    </div>
+					<div class="col-lg-4 col-md-3 wow ">
+                    	<div class="team-item">
+                        	<img class="img-fluid" src="{% static 'img/team.jpeg' %}"  style="max-width:100%; height:auto;" alt="">
+                        	
+                        </div>
+                    </div>
+                  </div>
+                  <br>
+                
+                     <!--<p class="fw-medium text-uppercase text-primary mb-2">In the year 2020,the central pollution control board has directed the state PCBs to
+								enforce implementation of real time monitoring of STPs and ETPs to ensure better compliance. They call this "online effluent quality and emission monitoring systems".
+					</p> 
+            </div>
+ </div>-->
+     <!-- Team Start -->
+	 <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="fw-medium text-uppercase text-primary mb-2">Our Clients</p>
+                <h1 class="display-5 mb-5">Meet our happy clients</h1>
+            </div>
+		    <section class="customer-logos slider mx-auto wow fadeInUp" data-wow-delay="0.1s">
+		     <div class="slide"><img src="{% static 'clients/VRDDHI.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/BHAVANI.jpg' %}"></div>
+		     
+		      <div class="slide"><img src="{% static 'clients/eurekha_forbes.jfif' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/EVERSURE.jpg' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/forthright.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/gamata_bio_energy.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/GEI_LAUNDRY.png' %}"></div>
+		
+		      
+		      <div class="slide"><img src="{% static 'clients/karnataka_engineering.PNG' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/Kneads & Needs-LOGO-FINAL horizontal-01.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/kumera.jpg' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/laundryji.png' %}"></div>
+		  
+		      <div class="slide"><img src="{% static 'clients/NATIONAL_INSURANCE_CO.jpeg' %}"></div>
+			  <div class="slide"><img src="{% static 'clients/The_Oriental_Insurance_Company_Logo.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/pro_aqua.png' %}"></div>
+		      
+		      <div class="slide"><img src="{% static 'clients/procyon.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/rbtroniks.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/resource_environmental.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/Rolls-Royce_plc.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/seamak_group.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/Sify.png' %}"></div>
+		      
+		      <div class="slide"><img src="{% static 'clients/tata_advance_systems.png' %}"></div>
+
+		      
+		      <div class="slide"><img src="{% static 'clients/UNTANGLE_SOFTWARE_INNOVATIONS.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/VAYU.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/vishnugupta_vishwa_vidyapeetham.png' %}"></div>
+		      
+		       <div class="slide"><img src="{% static 'clients/district6.png' %}"></div>
+		       <div class="slide"><img src="{% static 'clients/TAS.png' %}"></div>
+		       <div class="slide"><img src="{% static 'clients/nandini.jpg' %}"></div>
+		       <div class="slide"><img src="{% static 'clients/Indian_Institute_of_Horticultural_Research.jpg' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/KADAMBA.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/param_enviro.png' %}"></div>
+		      <div class="slide"><img src="{% static 'clients/priora.jfif' %}"></div>
+		     
+		   </section>
+           </div>
+        </div>
+		</div>
+{% endblock %}

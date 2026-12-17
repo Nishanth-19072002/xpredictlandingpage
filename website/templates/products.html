@@ -1,0 +1,459 @@
+ {% extends "base.html" %}
+{% load static %}
+ {% block content %}   
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <h1 class="display-3 text-white animated slideInRight">Products</h1>
+            <nav aria-label="breadcrumb">
+               <ol class="breadcrumb animated slideInRight mb-0">
+                    <li class="breadcrumb-item"><a href="/">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="contact">Products</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+
+
+    <!-- Features Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+               
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <!--  <p class="fw-medium text-uppercase text-primary mb-2">What are our Products</p> -->
+                    <h1 class="display-5 mb-4">Product Verticals</h1>
+                    <!-- <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et
+                        eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet
+                    </p> -->
+                    <div class="row gy-4">
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0 btn-lg-square rounded-circle bg-primary">
+                                    <i class="fa fa-cogs text-white"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <h4>Systems</h4>
+                                    <span>Special purpose sub assemblies and products.
+</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0 btn-lg-square rounded-circle bg-primary">
+                                    <i class="fa fa-wifi text-white"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <h4>Digital</h4>
+                                    <span>Dedicated vertical for developing custom software solutions.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0 btn-lg-square rounded-circle bg-primary">
+                                    <i class="fa fa-tint text-white"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <h4>Water</h4>
+                                    <span>Indigenous Omni waste water reclaimer.</span>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0 btn-lg-square rounded-circle bg-primary">
+                                    <i class="fa fa-rocket text-white"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <h4>Controls</h4>
+                                    <span>Make in India PLC for industrial products & Machine automation.</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="position-relative me-lg-4">
+                        <img class="img-fluid w-100" src="{% static 'img/predictions.png' %}" alt="">
+                <!--         <span
+                            class="position-absolute top-50 start-100 translate-middle bg-white rounded-circle d-none d-lg-block"
+                            style="width: 120px; height: 120px;"></span> -->
+                     <!--    <button type="button" class="btn-play" data-bs-toggle="modal"
+                            data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-bs-target="#videoModal">
+                            <span></span>
+                        </button> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features End -->
+    
+     <!-- Service Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto pb-4 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="fw-medium text-uppercase text-primary mb-2">Our Products</p>
+                <h1 class="display-5 mb-4">Xpredict Systems</h1>
+            </div>
+            <div class="row gy-5 gx-4">
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/image.jpg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/hidrec1.jpeg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">Hidrec Water Reclaimer STP/ETP</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">HidRec is a compact, modular, completely automated Waste water
+treatment and water reclaimer plant</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/gt1000.jpeg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/greasetrap2.jpeg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">Grease Trap <br>ETP</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Industrial Oil Remover from waste water.</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/AUTO_DOZER2.jpg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/autodozer.jpeg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">Auto Chemical Dosing System</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Dispense a precise amount of solution, which allows a user to keep their tank parameters stable</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/dosing_pumps.jpg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/dospumps.jpeg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">Micro Dozing <br>DC Pumps</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Peristatic pumps, Measure each drops.</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+    <!-- Service End -->
+    
+    
+         <!-- Service Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto pb-4 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="fw-medium text-uppercase text-primary mb-2">Our Products</p>
+                <h1 class="display-5 mb-4">Xpredict Digital</h1>
+            </div>
+            <div class="row gy-5 gx-4">
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/pmsoft.png' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/pmsoft.png' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">Custom ERP Solutions</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">GBS, X360, BIBCA, File Compressor</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/vbill.png' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/vbill.png' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">Insurance Broking <br>ERP</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">VPILOT, VBILL, VHR, VSERV, VHR, VPETTY</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/xsysscan.png' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/xsysscan.png' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">E-Commerce & Mobile Apps</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Xpredict Stores, Kneads & Kneads, Riva Plus, Laundryji, Vtap</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/drsti.png' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/drsti.png' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">Embeded & IIoT Solutions </h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Drsti, HMS, XSyscan, GT_Diagnose, MEWA - Smart EV App, XWasher, XSmart, DMD500</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+    <!-- Service End -->
+
+     <!-- Service Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto pb-4 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="fw-medium text-uppercase text-primary mb-2">Our Products</p>
+                <h1 class="display-5 mb-4">Xpredict Water</h1>
+            </div>
+            <div class="row gy-5 gx-4">
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/water_cleanser2.jpg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/water_cleanser2.jpg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">Pushkaraa Sediment Filter</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Filteration system For House-Hold usage.</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/EC.jpg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/EC.jpg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">EC  <br> STP/ETP</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Electro-coagulation System for STP and ETP waste water.</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/aeop.jpg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/aeop.jpg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">EAOP  <br> STP/ETP</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Electro-Coagulation Liquid for waste waters.</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/ocgm.png' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/ocgm.png' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">OCGM <br> STP/ETP</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Dosing Liquid for STP/ETP waste waters.</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+    <!-- Service End -->
+    
+    
+         <!-- Service Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto pb-4 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="fw-medium text-uppercase text-primary mb-2">Our Products</p>
+                <h1 class="display-5 mb-4">Xpredict Controls</h1>
+            </div>
+            <div class="row gy-5 gx-4">
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/plcv1.jpeg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/plcv1.jpeg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">XCON V1</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">It has 54 digital input/output pins, 16 analog inputs, 4 UARTs, a 16 MHz crystal oscillator, an ICSP header, and a reset button.</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/v31.jpeg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/v31.jpeg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">XCON V3</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Upgraded version of V1, with industrial Standard DC Power Input 24V, extended RS485 Communication.</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/v5.jpeg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/v5.jpeg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">XCON PLUS V5</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Upgrade to V2 with added wifi module and industry grade noise protections, Additionally can operate under high vibration & humid conditions</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item">
+                        <img class="img-fluids" src="{% static 'img/iot.jpeg' %}" alt="">
+                        <div class="service-img">
+                            <img class="img-fluid" src="{% static 'img/iot.jpeg' %}" alt="">
+                        </div>
+                        <div class="service-detail">
+                            <div class="service-title">
+                                <hr class="w-25">
+                                <h3 class="mb-0">XIoT V1</h3>
+                                <hr class="w-25">
+                            </div>
+                            <div class="service-text">
+                                <p class="text-white mb-0">Microcontroller with integrated Wi-Fi, dual-mode Bluetooth,  SPI / SDIO or I2C / UART interfaces, chip comes with 48 pins with multiple functions</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-light" href="">Read More</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div> 
+    <!-- Service End -->
+{% endblock %}

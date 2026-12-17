@@ -1,0 +1,122 @@
+ {% extends "base.html" %}
+{% load static %}
+ {% block content %}   
+ 
+     <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <h1 class="display-3 text-white animated slideInRight">Carrers</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb animated slideInRight mb-0">
+                    <li class="breadcrumb-item"><a href="/">Home</a></li>
+                    <li class="breadcrumb-item" aria-current="contact"><a href="/careers">Carrers</a></li>
+                    <li class="breadcrumb-item active" aria-current="contact">Apply Now</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+    <!-- Contact Start -->
+ <!-- Features Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.5s">
+                    <p class="fw-medium text-uppercase text-primary mb-2">Apply Now</p>
+                    <h1 class="display-5 mb-4">Be the part of the Amazing Team!</h1>
+                    <!-- <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et
+                        eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet
+                    </p> -->
+                    <div class="row gy-4">
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="ms-4 col-6">
+                                    <h3> {{jb.jtitle}}</h3>
+                                    <span>{{jb.lid.city}} - {{jb.jobtype}}</span><br>
+                                    <span>Experience - {{jb.exp}}</span><br>
+                                    <span>Salary - {%if jb.salary %}{{jb.salary}}{% else %}Not Disclosed{% endif %}</span><br>
+                                    <span>Qualification - {{jb.qualid.name}}</span><br><br>
+                                    <span>Required Skills  {{jb.skills|linebreaks }}</span>
+                                    <span>Job Description  {{jb.jobdesc|linebreaks }}</span><br>
+                                  
+                                </div>
+                                <div class="col-6">
+                                <button class="btn btn-primary py-2 px-5 apbtn" type="submit">Upload CV</button>
+                                <div id="appform">
+                                <br>
+                                	<div class="col-lg-12 fadeInUp">
+				                   	<form role="form" method="POST" action="/savejob" enctype="multipart/form-data">
+									 {% csrf_token %}
+									  <input type="text" class="form-control" id="fid"  name="fid" value="{{jb.id}}" required style="display:none;">
+				                        <div class="row g-3 ">
+				                            <div class="col-md-6">
+				                                <div class="form-floating required">
+				                               
+				                                 <input type="text" class="form-control" id="jfname" name="jfname" placeholder="Your Email" required>
+				                                    <label for="email">First Name</label>
+				                                </div>
+				                            </div>
+				                            <div class="col-md-6">
+				                                <div class="form-floating required">
+				                                    <input type="text" class="form-control" id="jlname" name="jlname" placeholder="Your Email" required>
+				                                    <label for="email">Last Name</label>
+				                                </div>
+				                            </div>
+				                            <div class="col-md-6">
+				                                <div class="form-floating required">
+				                                    <input type="text" class="form-control" id="jloca"  name="jloca" placeholder="Your Name" required>
+				                                    <label for="name">Location</label>
+				                                </div>
+				                            </div>
+				                            <div class="col-md-6">
+				                                <div class="form-floating required">
+				                                    <input type="tel" class="form-control" id="jcontact" name="jcontact" placeholder="Your Email" pattern="[6-9]{1}[0-9]{9}" required>
+				                                    <label for="email">Contact No</label>
+				                                </div>
+				                            </div>
+				                              <div class="col-md-6">
+				                                <div class="form-floating required">
+				                                    <input type="file" class="form-control" id="jresume"  name="jresume" placeholder="Your Name" required>
+				                                    <label for="name">Resume</label>
+				                                </div>
+				                            </div>
+				                            <div class="col-md-6">
+				                                <div class="form-floating">
+				                                    <input type="file" class="form-control" id="jattc" name="jattc" placeholder="Your Email">
+				                                    <label for="email">Attachment</label>
+				                                </div>
+				                            </div>
+				                            <div class="col-12">
+				                                <div class="form-floating required">
+				                                    <input type="email" class="form-control" id="jemail" name="jemail" placeholder="Subject" required>
+				                                    <label for="subject">Email</label>
+				                                </div>
+				                            </div>
+				                            
+				                            <div class="col-12">
+				                                <div class="form-floating required">
+				                                    <textarea class="form-control" placeholder="Leave a message here" id="jsd" name="jsd"
+				                                        style="height: 150px" required></textarea>
+				                                    <label for="message">Short Description</label>
+				                                </div>
+				                            </div>
+				                            <div class="col-12">
+				                                <button class="btn btn-primary py-3 px-5" type="submit">Apply Now</button>
+				                            </div>
+				                        </div>
+				                    </form>
+				                </div>
+                                </div>
+                            </div>	
+                            </div>
+                        </div>
+                  
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features End -->
+
+{% endblock %}

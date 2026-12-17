@@ -1,0 +1,23 @@
+# Virtual environments & local Python binaries
+venv/
+myprojectenv/
+lib/
+bin/
+include/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local database & editor/OS files
+db.sqlite3
+.DS_Store
+*.swp
+.project
+.pydevproject
+.wsgi_application
+
+# Large binary APKs (exceeds GitHub 100 MB limit)
+*.apk
